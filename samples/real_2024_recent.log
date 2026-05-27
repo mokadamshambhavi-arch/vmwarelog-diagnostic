@@ -1,0 +1,15 @@
+2024-03-18T09:23:52.722Z cpu60:2098313)0x453920a1bd40:[0x420017104eaa]MCSLockWait@vmkernel#nover+0x153 stack: 0x0
+2024-03-18T09:23:52.722Z cpu66:2098309)ALERT: NMI: 710: NMI IPI: RIPOFF(base):RBP:CS [0xecd0b(0x420017000000):0x4000:0xf48] (Src 0x1, CPU66)
+2024-03-18T09:23:52.722Z cpu46:2098312)0x45392099bd60:[0x42001710538a]MCSLockIRQWork@vmkernel#nover+0x4f stack: 0xedff26700000000
+2024-03-18T09:23:52.722Z cpu45:2097239)WARNING: Uplink: 21014: Queue 0 of device vmnic6 stuck, resetting the device
+2024-03-18T09:23:57.985Z cpu68:2097412)<NMLX_INF> nmlx5_core: vmnic5: nmlx5_en_UplinkLinkStateSetOS - (nmlx5_core_en_uplink.c:4764) Changing link status from DOWN Half Duplex 0 to UP Full Duplex 25000
+2024-03-18T09:23:58.001Z cpu68:2097412)<NMLX_INF> nmlx5_core: vmnic6: nmlx5_en_UplinkReset - (nmlx5_core_en_uplink.c:4053) Watchdog process reset
+2024-03-18T09:24:33.722Z cpu57:6632012)WARNING: Heartbeat: 827: PCPU 60 didn't have a heartbeat for 49 seconds, timeout is 14, 3 IPIs sent; *may* be locked up.
+2024-03-18T09:24:33.740Z cpu66:2098309)Panic: 589: Panic from another CPU (cpu 66, world 2098309): ip=0x4200170fbb91 randomOff=0x17000000:
+2024-03-18T09:24:33.740Z cpu66:2098309)Panic: 767: Saved backtrace: pcpu 66 Heartbeat NMI
+2024-03-18T09:24:33.740Z cpu66:2098309)pcpu 66 Heartbeat NMI: 0x45392081bd10:[0x42001710484c]MCSLockSpin@vmkernel#nover+0x41 stack: 0x4301b8303660
+2024-04-17T20:00:46.370Z In(182) vmkernel: cpu9:2098682)Uplink: 15492: vmnic1: clear flags 0x51822 DEVICE_OPEN_FAILED
+2024-04-17T20:00:46.370Z In(182) vmkernel: cpu9:2098682)Uplink: 15493: vmnic1: set flags 0x51826 DEVICE_OPENED
+2024-04-17T20:00:46.370Z In(182) vmkernel: cpu9:2098682)VMKAPIMOD: 110: failed to query port alias for Not found:
+2024-04-17T20:00:46.370Z In(182) vmkernel: cpu0:2097533)<NMLX_INF> nmlx5_core: vmnic1: nmlx5_en_UplinkStateSet - (nmlx5_core_en_uplink.c:4806) change state to <ENABLED,PROMISC,BROADCAST,MULTICAST>
+2024-04-17T20:00:46.370Z In(182) vmkernel: cpu0:2097533)<NMLX_INF> nmlx5_core: vmnic1: nmlx5_en_SetDevPortMtu - (nmlx5_core_en_main.c:2018) Port MTU (-22) is different than config

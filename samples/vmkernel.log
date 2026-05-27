@@ -1,0 +1,15 @@
+2024-03-15T08:00:01.234Z cpu0:12345)WARNING: ScsiDeviceIO: 2914: Cmd(0x123456789) 0x85, CmdSN 0x1 to dev "naa.60050764008184e62800000000000001" on path "vmhba0:C0:T0:L0" Failed: H:0x0 D:0x2 P:0x0 Valid sense data: 0x3 0x11 0x0.
+2024-03-15T08:00:02.100Z cpu1:12346)INFO: Vmxnet3: Vmxnet3_TxQueuesCreate: vmxnet3s0 succeeded
+2024-03-15T08:00:03.456Z cpu2:12347)ERROR: StorageApdHandler: ApdHandler_StartApdRecovery: ApdStart for device naa.60050764008184e62800000000000002 - initiating APD timeout handling
+2024-03-15T08:01:00.001Z cpu0:12348)WARNING: NMP: nmp_ThrottleLogForDevice:3789: Cmd(0x456) FAILED on device naa.6005076 path vmhba0:C0:T0:L0 - I/O error
+2024-03-15T08:01:30.789Z cpu3:12349)INFO: Migrate: LiveMigrate_Validate: vmotion validation passed
+2024-03-15T08:02:00.112Z cpu0:12350)ERROR: SCSI: SCSISenseDataValid: APD detected on path vmhba1:C0:T1:L0, retrying
+2024-03-15T08:02:15.333Z cpu1:12351)WARNING: Vol3: 2024: VMFS volume on device naa.6005 may be degraded
+2024-03-15T08:03:00.000Z cpu2:12352)INFO: vmkernel: Host memory usage at 87%
+2024-03-15T08:03:05.900Z cpu4:12353)ERROR: vmkernel: Out of memory: failed to allocate 4096 bytes for module storage
+2024-03-15T08:03:30.210Z cpu0:12354)WARNING: cpuSched: 1234: VM vcpuid 5 overcommit ratio 1.87 exceeds threshold
+2024-03-15T08:04:00.001Z cpu1:12355)INFO: net: vmnic0 link state changed to up
+2024-03-15T08:04:45.678Z cpu3:12356)ERROR: Heap: 2048: Heap vmklnx_slab_heap_0 at 0x123 ran out of memory; can't grow: limited to 256MB
+2024-03-15T08:05:00.001Z cpu0:12357)INFO: VSAN: VSANObserver: disk group rebuild started
+2024-03-15T08:05:30.100Z cpu2:12358)WARNING: VSAN: VsanDOMObjectHealthUpdate: object e4f50001-80a4-b9b4-b4e5 is degraded
+2024-03-15T08:06:00.000Z cpu1:12359)ERROR: vmkernel: NMI received, possible hardware failure on CPU 1

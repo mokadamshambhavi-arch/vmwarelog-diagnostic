@@ -1,0 +1,15 @@
+2024-01-15T09:12:03.810Z In(182) vmkernel: cpu0:2098001)Jumpstart plugin swapobjd activated.
+2024-01-15T09:12:04.003Z Wa(182) vmkernel: cpu3:2098042)ScsiDeviceIO: 2914: Cmd(0x123456789) 0x85, CmdSN 0x1 to dev "naa.60050764008184e62800000000000001" Failed: H:0x0 D:0x2 P:0x0 Valid sense data: 0x3 0x11 0x0.
+2024-01-15T09:12:05.217Z Er(182) vmkernel: cpu1:2098100)StorageApdHandler: ApdHandler_StartApdRecovery: ApdStart for device naa.60050764008184e62800000000000002
+2024-01-15T09:12:06.100Z In(182) vmkernel: cpu2:2098200)net: vmnic0 link state changed to up
+2024-01-15T09:12:07.450Z Er(182) vmkernel: cpu0:2098300)vmkernel: Out of memory: failed to allocate 4096 bytes for module storage
+2024-01-15T09:12:08.001Z Wa(182) vmkernel: cpu4:2098400)cpuSched: 1234: VM vcpuid 5 overcommit ratio 1.87 exceeds threshold
+2024-01-15T09:12:09.334Z Er(182) vmkernel: cpu1:2098500)vmkernel: NMI received, possible hardware failure on CPU 1
+2024-01-15T09:12:10.002Z In(182) vmkernel: cpu0:2098600)VSAN: VSANObserver: disk group rebuild started
+2024-01-15T09:12:11.118Z Wa(182) vmkernel: cpu2:2098700)VSAN: VsanDOMObjectHealthUpdate: object e4f50001-80a4-b9b4-b4e5 is degraded
+2024-01-15T09:12:12.003Z Er(163) Hostd[2098450]: [Originator@6876 sub=Default] IpmiIfcOpenIpmiOpen: open(/dev/ipmi0, RDWR) failed 2
+2024-01-15T09:12:13.201Z In(14) vobd[2097521]: [UserLevelCorrelator] 1012726884193us: [vob.user.ssh.session.closed] SSH session was closed for 'root@192.168.1.5'.
+2024-01-15T09:12:14.555Z Er(163) Hostd[2098450]: [Originator@6876 sub=Vmsvc] VM 'DBServer-02' failed to migrate: insufficient resources on target host
+2024-01-15T09:12:15.001Z Wa(163) Hostd[2098450]: [Originator@6876 sub=Libs] SSL: Failed to verify peer certificate for host 10.0.0.1
+2024-01-15T09:12:16.777Z In(182) vmkernel: cpu5:2098800)ClusterElection::StartupStateFunc: I'm better than host host-122
+2024-01-15T09:12:17.002Z Db(182) vmkernel: cpu0:2098900)Migrate: LiveMigrate_Validate: vmotion validation passed

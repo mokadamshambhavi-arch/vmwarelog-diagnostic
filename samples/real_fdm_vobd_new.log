@@ -1,0 +1,16 @@
+2013-08-04T20:45:06.190Z [FFC2AB90 error 'Election' opID=SWI-6fd0b774] [ClusterElection::SendAll] sendto 192.168.1.9 failed: Host is down
+2013-08-04T20:45:13.759Z [FFDF1B90 warning 'Cluster'] [HostPing::Ping] sendto[ipv4] 192.168.1.1: Host is down
+2013-06-11T11:11:08.743Z [2CC01B90 info 'Election'] MasterShutdown
+2013-06-11T11:11:09.038Z [FFE52B90 info 'Election' opID=SWI-6f90a274] [ClusterElection::ChangeState] Slave => Startup : Lost master
+2013-06-11T11:11:09.038Z [FFE52B90 info 'Cluster' opID=SWI-6f90a274] Change state to Startup:0
+2013-06-11T11:11:09.039Z [FFF15B90 verbose 'Cluster' opID=SWI-f6258ec6] [ClusterManagerImpl::CheckElectionState] Transitioned from Slave to Startup
+2013-06-11T11:11:09.039Z [FFF15B90 info 'Invt' opID=SWI-f6258ec6] [InventoryManagerImpl::NotifyDatastoreUnlockedLocally] Invoked for datastore (/vmfs/volumes/50e25d37-cffd0503-d212-0017a47708f2).
+2016-09-29T21:26:39.317Z [FFF09B70 warning 'Election' opID=SWI-586358c] [MasterVerificationInfo::ConnectComplete] Failed to connect to master host-57
+2016-09-29T21:26:39.317Z [FFF09B70 warning 'Election' opID=SWI-586358c] [ClusterElection::UpdateInvalidMasterCountMap] Host host-57 has been declared invalid 21 times
+2012-06-11T07:43:28.788Z [58A70B90 error 'SoapAdapter.HTTPService'] HTTP Transaction failed on stream TCP(local=127.0.0.1:0, peer=127.0.0.1:59492) with error N7Vmacore15SystemExceptionE(Connection reset by peer)
+2013-04-18T04:20:07.155Z [572D9B90 verbose 'Cluster' opID=SWI-ed717e0d] [ClusterDatastore::RemovePowerOffFileWork] Removed power off file.
+2015-08-12T15:45:07.712Z: [iscsiCorrelator] 10272162267932us: [vob.iscsi.target.async.event] The target iqn.2012-02.com.test:test issued an async event for vmhba32 @ vmk1 with reason code 0001
+2015-08-12T15:45:07.997Z: [iscsiCorrelator] 10272162552638us: [vob.iscsi.connection.stopped] iScsi connection 0 stopped for vmhba32:C1:T16
+2018-12-28T11:17:56.077Z: [APDCorrelator] 2034244476342us: [vob.storage.apd.start] Device or filesystem with identifier [77955655-79af1105-0000-000000000000] has entered the All Paths Down state.
+2018-12-28T15:19:23.752Z info hostd[9A81B70] [Originator@6876 sub=Vimsvc.ha-eventmgr] Event 33736 : Message on vm on esxi in ha-datacenter: The lock protecting 'vm.vmdk' has been lost, possibly due to underlying storage issues.
+2021-10-25T17:02:30Z esxupdate: 2336641: vmware.runcommand: INFO: runcommand called with: args = '['/sbin/esxcfg-advcfg', '-q', '-g', '/UserVars/EsximageNetTimeout']'

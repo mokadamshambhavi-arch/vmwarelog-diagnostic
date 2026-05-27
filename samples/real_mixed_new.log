@@ -1,0 +1,19 @@
+2017-04-25T05:50:49.742Z cpu3:37367)FSS: 5914: Failed to open file 'SRV-flat.vmdk'; Requested flags 0x40001, world: 37367 [vpxa-worker] (Existing flags 0x4008, world: 16219450 [vmx-vthread-5:SRV]): Busy
+2017-04-25T05:50:49.757Z cpu3:37367)FSS: 5914: Failed to open file 'SRV_1-flat.vmdk'; Requested flags 0x40001, world: 37367 [vpxa-worker] (Existing flags 0x4008, world: 16219451 [vmx-vthread-6:SRV]): Busy
+2017-04-25T05:50:49.761Z cpu3:37367)FSS: 5914: Failed to open file 'SRV_2-flat.vmdk'; Requested flags 0x40001, world: 37367 [vpxa-worker] (Existing flags 0x4008, world: 16219452 [vmx-vthread-7:SRV]): Busy
+2017-04-25T05:50:49.764Z cpu3:37367)FSS: 5914: Failed to open file 'SRV_3-flat.vmdk'; Requested flags 0x40001, world: 37367 [vpxa-worker] (Existing flags 0x4008, world: 16219453 [vmx-vthread-8:SRV]): Busy
+2015-06-30T07:17:08.051Z cpu0:32866)[ACPI Debug] Integer 0x 00000000 00001e00
+2015-06-30T07:17:09.001Z cpu0:32866)[ACPI Debug] String [0x16] "H2: 0xD7 Co..."
+[2007-07-13 15:35:00.336 'App' 16219056 info] [VpxLRO] -- BEGIN task-internal-23 -- -- [vpxa:getChanges]
+[2007-07-13 15:35:01.400 'App' 16219056 info] [VpxLRO] -- FINISH task-internal-23 -- -- [vpxa:getChanges]
+[2007-07-13 15:35:50.314 'App' 4320176 warning] ============BEGIN FAILED METHOD CALL DUMP============
+[2007-07-13 15:35:50.314 'App' 4320176 warning] Invoking [moveInto] on [vim.ResourcePool:pool0]
+[2007-07-13 15:34:53.352 'App' 10689456 warning] Fault Msg: "Error during the configuration of the host: Already exists"
+[2007-07-13 15:34:53.352 'App' 10689456 warning] ============END FAILED METHOD CALL DUMP============
+Jul 14 01:20:22.897: vmx| Turning off snapshot info cache.
+Jul 14 01:20:22.897: vmx| Turning off snapshot disk cache.
+Jul 14 01:20:22.898: vmx| SnapshotVMXConsolidateOnlineCB: Done with consolidate
+Jul 14 01:20:23.974: vcpu-0| <<< Log Throttled >>>
+vmx| [msg.disk.configureDiskError] Reason: Failed to lock the file.
+vmx| Msg_Post: Error
+vmx| [msg.checkpoint.continuesync.fail] Error encountered while restarting virtual machine after taking snapshot. The virtual machine will be powered off.
